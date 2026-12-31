@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Diego Cuestas 👋
+# Hola, soy Diego Cuestas
 
 ### **Data Analyst & Software Developer | Ingeniería en Ciencias y Sistemas (USAC)**
 
